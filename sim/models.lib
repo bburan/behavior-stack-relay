@@ -1,0 +1,25 @@
+* Behavioural models for the relay box
+.subckt TLV3201 out vm inp inn vp
+B1 x 0 V=0.5+0.5*tanh((v(inp)-v(inn))*2000)
+R1 x y 1k
+C1 y 0 30p
+B2 o 0 V=v(vm)+(v(vp)-v(vm))*v(y)
+Ro o out 50
+Ri inp 0 1G
+.ends
+* AQV252G: LED 1.14 V at 5 mA, operates at 0.5 mA typical and 3 mA maximum (3 mA used here), 0.08 ohm
+.subckt AQV252G a k d2 d1
+D1 a x LEDIR
+Vm x k 0
+Bc 0 c I=i(Vm)/3m
+Rc c 0 1
+Cc c 0 300u
+S1 d1 d2 c 0 SSR
+.ends
+.model LEDIR D(IS=1e-14 N=1.6 RS=3)
+.model SSR SW(VT=0.9 VH=0.1 RON=0.08 ROFF=1G)
+.model RED D(IS=1e-17 N=2.2 RS=10)
+.model BAT54 D(IS=2e-7 N=1.05 RS=1 CJO=10p)
+.model SS34 D(IS=1e-6 N=1.05 RS=0.04 CJO=300p)
+.model AO3400A VDMOS(Vto=1.05 Kp=40 Rd=0.01 Rs=0.005 Rg=3 Cgdmax=200p Cgdmin=40p Cgs=550p Cjo=100p Is=1e-11 Rb=0.02 BV=30)
+.model TVS30 D(IS=1e-12 N=1 RS=0.05 BV=35 IBV=1m CJO=500p)

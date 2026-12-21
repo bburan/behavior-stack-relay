@@ -20,7 +20,10 @@ Limits for the whole stack:
 - Supply: 3 A (fuse, jack, supply). Two lights and two 1 A dispensers firing together draw about 2.9 A from 28 V.
 
 Board: 72 x 62 mm, 4 layers, same outline and stacking header as the other boxes. Toggles and indicators along the front, loads
-on the left, control jacks on the back. There is no front-left mounting hole: the connectors need that corner.
+on the left, control jacks on the back. Four M3 holes at
+(13.3, 55.5), (67.5, 58.5), (61.6, 19.0) and (13.3, 13.3) mm from the back-left corner, shared with the power box.
+The two right-hand holes also match the first strobe boards (REV F); the left ones do not. 14 mm standoffs fit between boards;
+above a relay box with a spacer header the gap is about 29.6 mm.
 
 ## Stacking
 

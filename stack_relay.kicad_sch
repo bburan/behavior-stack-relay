@@ -13073,6 +13073,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 391.16 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ced9123-ed6f-5ccb-bdfc-86cc61889f82")
+		(property "Reference" "H4"
+			(at 389.89 187.325 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 393.7 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 391.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 391.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "stack_relay"
+				(path "/3325032a-89e4-5173-950d-22e5e3037217"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 355.6 167.64 0)
 		(unit 1)
@@ -13816,7 +13892,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 360.68 182.88 0)
+		(at 345.44 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13825,8 +13901,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ebd5d77-4025-5c2b-8316-e31f6691a678")
-		(property "Reference" "H2"
-			(at 359.41 187.325 0)
+		(property "Reference" "H1"
+			(at 344.17 187.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13837,7 +13913,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 363.22 184.15 0)
+			(at 347.98 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13849,7 +13925,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 360.68 182.88 0)
+			(at 345.44 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13860,7 +13936,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 182.88 0)
+			(at 345.44 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13871,7 +13947,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 360.68 182.88 0)
+			(at 345.44 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13884,7 +13960,7 @@
 		(instances
 			(project "stack_relay"
 				(path "/3325032a-89e4-5173-950d-22e5e3037217"
-					(reference "H2")
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -15867,7 +15943,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 375.92 182.88 0)
+		(at 360.68 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15876,8 +15952,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d24546c-fed3-5d23-9e8f-c28b8c3bf2a5")
-		(property "Reference" "H3"
-			(at 374.65 187.325 0)
+		(property "Reference" "H2"
+			(at 359.41 187.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15888,7 +15964,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 378.46 184.15 0)
+			(at 363.22 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15900,7 +15976,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 375.92 182.88 0)
+			(at 360.68 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15911,7 +15987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 182.88 0)
+			(at 360.68 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15922,7 +15998,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 375.92 182.88 0)
+			(at 360.68 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15935,7 +16011,7 @@
 		(instances
 			(project "stack_relay"
 				(path "/3325032a-89e4-5173-950d-22e5e3037217"
-					(reference "H3")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -17897,6 +17973,82 @@
 			(project "stack_relay"
 				(path "/3325032a-89e4-5173-950d-22e5e3037217"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 375.92 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a0397d8-d585-5cba-a075-2b5fce17c242")
+		(property "Reference" "H3"
+			(at 374.65 187.325 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 378.46 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 375.92 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 375.92 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "stack_relay"
+				(path "/3325032a-89e4-5173-950d-22e5e3037217"
+					(reference "H3")
 					(unit 1)
 				)
 			)

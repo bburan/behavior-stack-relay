@@ -3,14 +3,21 @@
 Four isolated solid-state relay channels for the strobe/power box stack. Add a second relay box for more channels (see Stacking).
 Based on `circuits/behavior_switch` (buffered build).
 
-All four outputs are identical. Each has a 4-way pluggable connector (3.5 mm pitch, mating plug KF2EDGK-3.5-4P, C440849):
+All four outputs are identical. Each has a 3-way pluggable connector (3.5 mm pitch, mating plug KF2EDGK-3.5-3P, C440848):
 
-| Terminal | Light or solenoid | Dispenser |
+| Terminal | Light, solenoid or cue light | Dispenser |
 |---|---|---|
-| 1 +12V | one wire | - |
+| 1 supply | one wire | red |
 | 2 switched | other wire | white (operate) |
 | 3 ground | - | black |
-| 4 supply | - | red (needs a 28 V supply on the power box) |
+
+**Terminal 1 voltage is set by a jumper next to the connector** (2x2 header, 2.0 mm pitch, JP1..JP4, printed 12V / VIN).
+Fit one 2.0 mm jumper cap (XKB X4602-A1NIB, C2938576, 3 A; not fitted by JLCPCB; standard 2.54 mm caps do not fit) on the row for the voltage the device needs. With no cap terminal 1
+is off. A dispenser needs VIN with a 28 V supply on the power box. Check the jumper before plugging in a device: a 12 V device
+set to VIN with a 24 or 28 V supply will burn out.
+
+Cue lights: use 12 V LED indicators (built-in resistor), or a bare LED with a series resistor at the LED, about 560 ohm for
+18 mA (0.25 W resistor). There is no 5 V output: the stack's +5V is the isolated sensor supply and must not carry loads.
 
 Fit a diode across each solenoid, at the solenoid. D13..D43 only limit the spike to about 35 V.
 
@@ -38,6 +45,8 @@ Control: 3.5 mm jack per channel, tip = signal, sleeve = signal ground. On above
 
 Override: one toggle per channel, Yuen Fung MT-0-103-C004-N004-RS (C22448931): up = ON, middle = AUTO, down = OFF. All three
 positions stay put. Up should join terminals 2-3; check this and the fit on a real switch before ordering boards. The indicator is
-in series with the relay input, so it shows the real relay drive.
+in series with the relay input, so it shows the real relay drive. The indicators are side-looking red LEDs
+(Lite-On LTST-S270KRKT, C125114) at the front edge, left of each toggle, 0.3 mm above the board: a 1.5-2 mm hole in the
+housing wall in front of each, or a 0.4-0.6 mm thin spot of white or clear filament, shows them.
 
 Simulation: `python sim/run_all.py` (needs numpy and KiCad); the circuit is read from the schematic.

@@ -43,4 +43,7 @@ if __name__ == '__main__':
     check('dispenser operate line', w[m].max() < 0.5 and w[d['time'] > 50e-3].min() > 27, 'pulled to %.2f V when on, %.1f V when off (10k pull-up assumed)' % (w[m].mean(), w[-1]))
     d = run('PULSE(0 5 5m 10u 10u 25m 1)', n=1, load='RB P12 CH1_SW 16.4'); m = (d['time'] > 25e-3) & (d['time'] < 29e-3); i = -d['iv12']
     check('light, 733 mA', abs(i[m].mean() - 0.73) < 0.02 and i[d['time'] > 50e-3].max() < 0.01, '%.0f mA on, relay drops %.0f mV' % (1e3*i[m].mean(), 1e3*(d['vch1_sw'] - d['vpg'])[m].mean()))
+    d = run('PULSE(0 5 5m 10u 10u 25m 1)', n=2, load='DQ P12 Q RED\nRQ Q CH2_SW 560', extra=['v(q)'])
+    m = (d['time'] > 25e-3) & (d['time'] < 29e-3); il = ((d['vq'] - d['vch2_sw'])[m]).mean() / 560
+    check('12 V cue light, LED with 560 ohm', 0.012 < il < 0.025 and abs(d['vq'][d['time'] > 50e-3] - d['vch2_sw'][d['time'] > 50e-3]).max()/560 < 1e-4, 'cue LED %.1f mA on, off after' % (1e3*il))
     print('%d of %d checks passed' % (sum(OK), len(OK))); sys.exit(not all(OK))
